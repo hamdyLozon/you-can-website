@@ -18,4 +18,4 @@
 
 ## المتبقي
 - [ ] مراجعة الفريق للترجمة الإنجليزية.
-- [ ] الاستضافة (GitHub Pages مثلاً)، ثم إضافة `og:image` و`og:url` بالرابط النهائي.
+- [x] الاستضافة على GitHub Pages: https://hamdylozon.github.io/you-can-website/ (مع `og:image` و`og:url`).
